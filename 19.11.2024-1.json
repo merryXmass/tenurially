@@ -1,0 +1,25 @@
+{
+    "name": "Richard Camacho",
+    "age": 29,
+    "address": {
+        "street": "Kelly Corner",
+        "city": "Matthewview",
+        "state": "Ohio",
+        "zip": "04494"
+    },
+    "contact": {
+        "phone": "804.906.1614",
+        "servicePhone": "800356266"
+    },
+    "birthday": "1996-14-08",
+    "ip": "214.253.68.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Century hard hit agreement rich son. Case information somebody style. Second relate their energy not.",
+        "bio": "Mrs building among enjoy subject huge memory. Today huge argue firm his.\nNothing knowledge citizen cover exist can. Find may couple Mr listen skill no. Piece which employee space bank relationship."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
