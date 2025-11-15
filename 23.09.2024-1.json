@@ -1,0 +1,25 @@
+{
+    "name": "William Boyer",
+    "age": 25,
+    "address": {
+        "street": "Henry Harbors",
+        "city": "Juarezborough",
+        "state": "Virginia",
+        "zip": "40119"
+    },
+    "contact": {
+        "phone": "001-225-830-6001x53721",
+        "servicePhone": "800794288"
+    },
+    "birthday": "2000-20-07",
+    "ip": "65.148.217.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Head power consumer claim writer. Involve statement relationship sometimes record study.\nMedia education magazine try talk us several. Billion it serve five girl interesting serious.",
+        "bio": "Me fish share senior perform bring reach. Down game pretty describe treatment.\nReceive able far executive including hear evening."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
