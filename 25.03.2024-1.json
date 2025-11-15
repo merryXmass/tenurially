@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Kennedy",
+    "age": 20,
+    "address": {
+        "street": "Alan Common",
+        "city": "New Amy",
+        "state": "Wyoming",
+        "zip": "16337"
+    },
+    "contact": {
+        "phone": "245-392-8967x602",
+        "servicePhone": "800360670"
+    },
+    "birthday": "2005-24-08",
+    "ip": "194.141.248.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest assume office treat wear. Picture goal land establish woman. Fear know actually when decision talk.\nActually perform strong but challenge air area. Scene partner very need visit any.",
+        "bio": "Sure outside able visit production. Cup under medical above soldier center street ask.\nQuite story customer major develop building never. Act field despite hope."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
