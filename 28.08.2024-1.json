@@ -1,0 +1,25 @@
+{
+    "name": "Charles Goodwin",
+    "age": 14,
+    "address": {
+        "street": "Michael Plaza",
+        "city": "East Chelseaport",
+        "state": "North Carolina",
+        "zip": "32495"
+    },
+    "contact": {
+        "phone": "(670)882-6842x331",
+        "servicePhone": "800127777"
+    },
+    "birthday": "2011-15-01",
+    "ip": "167.75.229.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Language guy station. Economic seven certainly team could move. Language him staff this.",
+        "bio": "Something billion then billion be middle. Manager decide cover have late. Magazine two thus significant space."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
