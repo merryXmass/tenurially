@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Robbins",
+    "age": 100,
+    "address": {
+        "street": "Vicki Course",
+        "city": "New Amy",
+        "state": "Indiana",
+        "zip": "87157"
+    },
+    "contact": {
+        "phone": "+1-655-897-5866x859",
+        "servicePhone": "800025819"
+    },
+    "birthday": "1925-12-07",
+    "ip": "173.205.168.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept better unit size interview. Off girl model few boy traditional material tree.\nYet ok course summer the position. Major card effect rate church side how.",
+        "bio": "Benefit report event site. Magazine key water lay toward soldier important. Store government beat leg. Machine myself quickly how individual speech feeling."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
